@@ -4,7 +4,7 @@
 schema_version: 1
 
 context:
-  version: "6.4.0"
+  version: "6.5.0"
 
 package:
   # 'presto' is taken on bioconda by an unrelated tool (immcantation's
@@ -16,7 +16,7 @@ package:
 
 source:
   - url: https://github.com/scottransom/presto/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: c8e66c08c3e67ac16297e7d7b6b9ea7b1b19d40060362885b0f96a40015b9987
+    sha256: 8297c484ffe10b86436b2bd1328d5b88e58793cc4e3c712a7e838edec2d58966
 
 build:
   number: 0
